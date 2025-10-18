@@ -1,0 +1,161 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    background-color: #f0f2f5;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    flex-grow: 1;
+}
+
+#imageCanvas {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: default;
+    background-color: #fff;
+    max-width: 100%;
+}
+
+.sidebar {
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #fff;
+    border-radius: 5px;
+}
+
+.sidebar-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.draggable-text {
+    padding: 10px;
+    border: 1px solid #ddd;
+    background-color: #f9f9f9;
+    cursor: grab;
+    border-radius: 3px;
+    transition: background-color 0.2s;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.draggable-text:hover {
+    background-color: #eee;
+}
+
+.delete-snippet {
+    cursor: pointer;
+    color: #aaa;
+    font-size: 12px;
+}
+
+.delete-snippet:hover {
+    color: #f00;
+}
+
+.add-text-container {
+    display: flex;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+#newTextInput {
+    flex-grow: 1;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+#addTextButton {
+    padding: 5px 10px;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.toolbar {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.toolbar label {
+    font-size: 14px;
+}
+
+.toolbar input[type="color"] {
+    width: 40px;
+    height: 30px;
+    border: 1px solid #ccc;
+    padding: 2px;
+}
+
+.toolbar input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+#saveButton, #deleteButton {
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+#saveButton {
+    background-color: #4CAF50;
+}
+
+#saveButton:hover {
+    background-color: #45a049;
+}
+
+#deleteButton {
+    background-color: #f44336;
+}
+
+#deleteButton:hover {
+    background-color: #da190b;
+}
+
+#imageLoader {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    background-color: #fff;
+}
+
+.draggable-text:active {
+    opacity: 0.6;
+}
